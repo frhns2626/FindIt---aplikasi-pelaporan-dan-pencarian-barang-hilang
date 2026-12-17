@@ -1,0 +1,5 @@
+# Copy to key.properties and supply your own upload keystore (never commit it).
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=C:/secure/findit-upload.jks
